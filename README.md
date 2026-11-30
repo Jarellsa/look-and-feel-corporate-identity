@@ -15,12 +15,12 @@ Voor de opdrachtgever Gemeenten Iconen heb ik een website ontworpen en ontwikkel
 De website weergeeft een verzameling iconen die gebruikt kunnen worden op gemeentelijke en overheids websites. Bezoekers kunnen de illustraties bekijken en informatie vinden over het gebruik, de rechten en de mogelijkheden om bij te dragen aan het project. Zij kunnen via de github van de opdrachtgever de iconenset en de illustratieset downloaden.
 
 De website bestaat uit zeven pagina's:
-<-	Home: introductie van het project.
-<-  Iconenpagina: overzicht van de iconen set 
-<-	Illustraties: overzicht van de beschikbare illustraties.
-<-	Doe mee: informatie over de bijdragen aan het project.
-<-	Rechtenvrij: informatie over de gebruiksrechten van de iconen en illustraties.
-<-	Credits: vermelding van de betrokkenen en gebruikte bronnen.
+- Home: introductie van het project.
+- Iconenpagina: overzicht van de iconen set 
+- Illustraties: overzicht van de beschikbare illustraties.
+- Doe mee: informatie over de bijdragen aan het project.
+- Rechtenvrij: informatie over de gebruiksrechten van de iconen en illustraties.
+- Credits: vermelding van de betrokkenen en gebruikte bronnen.
 
 
 <!-- Voeg een link toe naar Github Pages 🌐-->
